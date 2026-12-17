@@ -34,7 +34,7 @@ sistema_visual:
 voz:
   idioma: "es-MX"
   velocidad: 1.07
-  estilo: "Conversacional, claro y cálido, como una divulgadora que platica con jóvenes; entusiasta sin sonar a locutor de anuncios."
+  estilo: "Conversacional, claro y cálido, como quien platica con jóvenes; entusiasta sin sonar a locutor de anuncios."
   elevenlabs:
     modelo: "eleven_multilingual_v2"
     # voice_id va en la variable de entorno ELEVENLABS_VOICE_ID
