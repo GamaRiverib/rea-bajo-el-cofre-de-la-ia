@@ -17,9 +17,9 @@ escenas:
   - id: "e3-s1"
     audio_texto: "La IA moderna no sigue una receta: aprende pistas que se repiten en millones de ejemplos."
   - id: "e4-s1"
-    audio_texto: "Por dentro vive un LLM. Imagina un cuarto cerrado que leyó millones de libros, sin ventanas ni celular."
+    audio_texto: "Por dentro vive un LLM. Imagina a alguien encerrado en un cuarto sin ventanas ni celular, que se leyó millones de libros."
   - id: "e4-s2"
-    audio_texto: "Ojo: adentro no hay nadie. Es solo una forma de imaginarlo."
+    audio_texto: "Ojo: en realidad no hay nadie adentro. Son miles de millones de números haciendo cálculos."
   - id: "e4-s3"
     audio_texto: "La app de chat es la ranura de la puerta: le pasas una hoja con texto y te devuelve otra."
     sfx: [{ en_palabra: "devuelve", efecto: "gis", volumen: 0.4 }]
