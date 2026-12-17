@@ -40,7 +40,17 @@ voz:
     # voice_id va en la variable de entorno ELEVENLABS_VOICE_ID
   gemini:
     modelo: "gemini-3.8-flash-tts"
-    voz: "Kore"
+    # Voz clonada de Gama en Google AI Studio (alternativa: voice_b00tz0szsho2).
+    voz: "voice_9lmfcxnusjuy"
+    temperatura: 1
+    # Estilo de narración. Describe cómo habla, no quién es: el timbre ya viene de la voz clonada.
+    estilo: >-
+      Profesor cercano que le cuenta algo fascinante a estudiantes de 9 a 16 años, en español
+      latinoamericano neutro y con dicción limpia. Ritmo ágil y fácil de seguir, como en una
+      plática y no como lectura. Entonación viva: sube con curiosidad en las preguntas, baja y
+      se detiene un poco en las ideas clave, y se nota la sonrisa al hablar. Pausas breves en
+      las comas y antes de la palabra importante de cada frase. Energía constante de principio a
+      fin, sin sonar a locutor de anuncios ni a voz robótica o monótona.
 
 cta:
   web: "gamarivera.dev"

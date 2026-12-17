@@ -30,3 +30,5 @@ escenas:
     sfx: [{ en_palabra: "app", efecto: "gis", volumen: 0.4 }]
   - id: "e6-s1"
     audio_texto: "Descarga gratis el Módulo 1 y su juego de tarjetas."
+  - id: "e6-s2"
+    audio_texto: "Lo encuentras en gamarivera punto dev."
