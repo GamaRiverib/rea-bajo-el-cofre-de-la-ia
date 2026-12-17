@@ -18,9 +18,9 @@ actividad: "m2-error-y-juego-limpio"
 |**Objetivo de aprendizaje**|Explicar cómo un Modelo de Lenguaje aprende patrones mediante ensayo, error y retroalimentación humana en tres etapas, comprendiendo que sus respuestas dependen directamente de los datos con los que practicó.|
 |**Palabras clave**|Entrenamiento de IA, Parámetros, Pre-entrenamiento, Ajuste fino, Alineación, Sesgo de datos, Modelos de lenguaje, REA.|
 |**Licencia abierta**|Creative Commons Atribución-CompartirIgual 4.0 Internacional (**CC BY-SA 4.0**). Se permite copiar, adaptar y compartir citando la autoría y manteniendo la misma licencia.|
-|**Identificador y fuente**|**DOI:** `10.5281/zenodo.XXXXXXX` (pendiente de reservar) · **Fuente editable:** [github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia](https://github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia)|
+|**Identificador y fuente**|**DOI:** `10.5281/zenodo.25342297` · **Fuente editable:** [github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia](https://github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia)|
 
-> **Cita sugerida:** Rivera Ibarra, J. G. (2026). _El tablero de perillas: cómo entrena una IA_ (v1.0.0). Serie _Bajo el cofre de la IA_, Módulo 2. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX · Licencia CC BY-SA 4.0.
+> **Cita sugerida:** Rivera Ibarra, J. G. (2026). _El tablero de perillas: cómo entrena una IA_ (v1.0.0). Serie _Bajo el cofre de la IA_, Módulo 2. Zenodo. https://doi.org/10.5281/zenodo.25342297 · Licencia CC BY-SA 4.0.
 > 
 >   
 

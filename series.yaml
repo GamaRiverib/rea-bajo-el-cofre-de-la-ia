@@ -4,7 +4,7 @@ serie:
   subtitulo: "Recursos Educativos Abiertos para entender la Inteligencia Artificial, los LLM y los Agentes"
   version: "1.0.0"
   fecha: "Diciembre de 2026"
-  concept_doi: "10.5281/zenodo.XXXXXXX"   # reemplazar al reservar el DOI
+  concept_doi: "10.5281/zenodo.25342297"   # DOI de v1.0.0; al publicar, cambiar al Concept DOI
   publico: "9 a 16 años · útil también para personas adultas sin perfil técnico"
   autor: "José Gamaliel Rivera Ibarra"
   autoria: "Investigador independiente"

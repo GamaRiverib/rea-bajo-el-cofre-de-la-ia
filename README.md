@@ -4,7 +4,7 @@
 
 [![Licencia: CC BY-SA 4.0](https://img.shields.io/badge/Licencia-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 [![Versión](https://img.shields.io/badge/Versi%C3%B3n-v1.0.0-blue.svg)](CHANGELOG.md)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.XXXXXXX-007ec6.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25342297-007ec6.svg)](https://doi.org/10.5281/zenodo.25342297)
 [![Modalidad](https://img.shields.io/badge/Actividades-100%25%20Sin%20computadora-brightgreen.svg)](#cómo-usar-esta-colección)
 
 ---
@@ -36,7 +36,7 @@
 | **Módulo 5** | **El súper embudo: cómo la IA acelera la ciencia** | Agentes científicos y modelos especializados en medicina (proteínas), arqueología (papiros de Herculano) y algoritmos. | [Markdown](fuentes-editables/05-super-embudo.md) |
 | **Módulo 6** | **Copiloto, no piloto automático: límites y criterio** | Alucinaciones, falta de comprensión real, adulación (*sycophancy*), sesgos, huella ambiental y criterio ético. | [Markdown](fuentes-editables/06-copiloto-no-piloto-automatico.md) |
 
-> **Descargas oficiales (PDF):** los cuadernillos maquetados a color, las fichas de actividades en blanco y negro y la serie completa en un solo archivo se descargan desde el depósito preservado en **Zenodo**: [doi.org/10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX). Este repositorio guarda solo las fuentes editables; así cada descarga cuenta en un único lugar y siempre apunta a la versión vigente.
+> **Descargas oficiales (PDF):** los cuadernillos maquetados a color, las fichas de actividades en blanco y negro y la serie completa en un solo archivo se descargan desde el depósito preservado en **Zenodo**: [doi.org/10.5281/zenodo.25342297](https://doi.org/10.5281/zenodo.25342297). Este repositorio guarda solo las fuentes editables; así cada descarga cuenta en un único lugar y siempre apunta a la versión vigente.
 
 ---
 
@@ -51,7 +51,7 @@
 ## Cómo citar esta colección
 
 ### Formato APA (7.ª edición)
-> Rivera Ibarra, J. G. (2026). *Bajo el cofre de la IA: Serie de Recursos Educativos Abiertos sobre Inteligencia Artificial, LLMs y Agentes para niñas, niños y jóvenes (9 a 16 años)* (Versión 1.0.0) [Recurso Educativo Abierto]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+> Rivera Ibarra, J. G. (2026). *Bajo el cofre de la IA: Serie de Recursos Educativos Abiertos sobre Inteligencia Artificial, LLMs y Agentes para niñas, niños y jóvenes (9 a 16 años)* (Versión 1.0.0) [Recurso Educativo Abierto]. Zenodo. https://doi.org/10.5281/zenodo.25342297
 
 ### Formato BibTeX
 ```bibtex
@@ -62,8 +62,8 @@
   year         = 2026,
   publisher    = {Zenodo},
   version      = {1.0.0},
-  doi          = {10.5281/zenodo.XXXXXXX},
-  url          = {https://doi.org/10.5281/zenodo.XXXXXXX}
+  doi          = {10.5281/zenodo.25342297},
+  url          = {https://doi.org/10.5281/zenodo.25342297}
 }
 ```
 

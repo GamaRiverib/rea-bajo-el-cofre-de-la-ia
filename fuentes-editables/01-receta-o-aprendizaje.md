@@ -18,9 +18,9 @@ actividad: "m1-tarjetas-clasificacion"
 |**Objetivo de aprendizaje**|Distinguir entre software tradicional basado en reglas fijas y sistemas de Inteligencia Artificial (Machine Learning, Deep Learning, LLMs y Agentes), reconociendo sus límites mediante ejemplos cotidianos.|
 |**Palabras clave**|Inteligencia Artificial, Machine Learning, Deep Learning, LLM, Agentes de IA, Software tradicional, Pensamiento computacional, REA.|
 |**Licencia abierta**|Creative Commons Atribución-CompartirIgual 4.0 Internacional (**CC BY-SA 4.0**). Se permite copiar, adaptar y compartir citando la autoría y manteniendo la misma licencia.|
-|**Identificador y fuente**|**DOI:** `10.5281/zenodo.XXXXXXX` (pendiente de reservar) · **Fuente editable:** [github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia](https://github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia)|
+|**Identificador y fuente**|**DOI:** `10.5281/zenodo.25342297` · **Fuente editable:** [github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia](https://github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia)|
 
-> **Cita sugerida:** Rivera Ibarra, J. G. (2026). _¿Receta o aprendizaje? El mapa de la IA_ (v1.0.0). Serie _Bajo el cofre de la IA_, Módulo 1. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX · Licencia CC BY-SA 4.0.
+> **Cita sugerida:** Rivera Ibarra, J. G. (2026). _¿Receta o aprendizaje? El mapa de la IA_ (v1.0.0). Serie _Bajo el cofre de la IA_, Módulo 1. Zenodo. https://doi.org/10.5281/zenodo.25342297 · Licencia CC BY-SA 4.0.
 > 
 >   
 

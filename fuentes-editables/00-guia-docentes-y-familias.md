@@ -16,9 +16,9 @@ slug: "00-guia-docentes-y-familias"
 |**Cobertura**|Serie completa de 6 módulos autocontenidos (_Bajo el cofre de la IA_), 45 a 50 minutos por módulo, 100% aplicables sin computadora ni internet.|
 |**Palabras clave**|Guía didáctica, Alfabetización en IA, Educación K-12, Pensamiento computacional, Actividades desconectadas, Recursos Educativos Abiertos, REA.|
 |**Licencia abierta**|Creative Commons Atribución-CompartirIgual 4.0 Internacional (**CC BY-SA 4.0**). Se permite copiar, adaptar y compartir citando la autoría y manteniendo la misma licencia.|
-|**Identificador y fuente**|**DOI de colección:** `10.5281/zenodo.XXXXXXX` (pendiente de reservar) · **Fuente editable:** [github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia](https://github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia)|
+|**Identificador y fuente**|**DOI de colección:** `10.5281/zenodo.25342297` · **Fuente editable:** [github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia](https://github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia)|
 
-> **Cita sugerida:** Rivera Ibarra, J. G. (2026). _Guía para docentes y familias: cómo facilitar la serie de IA (9 a 16 años)_ (v1.0.0). Serie _Bajo el cofre de la IA_, Guía +1. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX · Licencia CC BY-SA 4.0.
+> **Cita sugerida:** Rivera Ibarra, J. G. (2026). _Guía para docentes y familias: cómo facilitar la serie de IA (9 a 16 años)_ (v1.0.0). Serie _Bajo el cofre de la IA_, Guía +1. Zenodo. https://doi.org/10.5281/zenodo.25342297 · Licencia CC BY-SA 4.0.
 > 
 >   
 

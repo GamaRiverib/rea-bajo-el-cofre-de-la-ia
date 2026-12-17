@@ -18,9 +18,9 @@ actividad: "m6-alucinaciones-y-semaforo"
 |**Objetivo de aprendizaje**|Identificar las limitaciones técnicas, ambientales y humanas de la Inteligencia Artificial —conectándolas con la forma en que funciona— para decidir con criterio cuándo usarla como copiloto y cuándo no delegarle una tarea.|
 |**Palabras clave**|Límites de la IA, Alucinaciones, Sesgo algorítmico, Pensamiento crítico, Privacidad, Huella energética, Ética de la IA, REA.|
 |**Licencia abierta**|Creative Commons Atribución-CompartirIgual 4.0 Internacional (**CC BY-SA 4.0**). Se permite copiar, adaptar y compartir citando la autoría y manteniendo la misma licencia.|
-|**Identificador y fuente**|**DOI:** `10.5281/zenodo.XXXXXXX` (pendiente de reservar) · **Fuente editable:** [github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia](https://github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia)|
+|**Identificador y fuente**|**DOI:** `10.5281/zenodo.25342297` · **Fuente editable:** [github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia](https://github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia)|
 
-> **Cita sugerida:** Rivera Ibarra, J. G. (2026). _Copiloto, no piloto automático: límites y criterio_ (v1.0.0). Serie _Bajo el cofre de la IA_, Módulo 6. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX · Licencia CC BY-SA 4.0.
+> **Cita sugerida:** Rivera Ibarra, J. G. (2026). _Copiloto, no piloto automático: límites y criterio_ (v1.0.0). Serie _Bajo el cofre de la IA_, Módulo 6. Zenodo. https://doi.org/10.5281/zenodo.25342297 · Licencia CC BY-SA 4.0.
 > 
 >   
 

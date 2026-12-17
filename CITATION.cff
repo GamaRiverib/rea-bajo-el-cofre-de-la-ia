@@ -12,8 +12,8 @@ authors:
     given-names: "José Gamaliel"
     affiliation: "Investigador independiente"
     # orcid: "https://orcid.org/0000-000X-XXXX-XXXX"
-# Reemplazar al reservar el DOI en Zenodo (usar el Concept DOI)
-# doi: "10.5281/zenodo.XXXXXXX"
+# DOI de la versión 1.0.0 (reservado en Zenodo)
+doi: "10.5281/zenodo.25342297"
 keywords:
   - "Recursos Educativos Abiertos"
   - "Open Educational Resources"

@@ -18,9 +18,9 @@ actividad: "m4-equipo-agente-y-permisos"
 |**Objetivo de aprendizaje**|Diferenciar un Modelo de Lenguaje aislado de un Agente de IA capaz de planear, usar herramientas externas y corregir errores paso a paso, reconociendo su potencial cotidiano, sus nuevos riesgos y el valor de la supervisión humana.|
 |**Palabras clave**|Agentes de IA, Herramientas, Ciclo de acción, Automatización, Memoria externa, Supervisión humana, Modelos de lenguaje, REA.|
 |**Licencia abierta**|Creative Commons Atribución-CompartirIgual 4.0 Internacional (**CC BY-SA 4.0**). Se permite copiar, adaptar y compartir citando la autoría y manteniendo la misma licencia.|
-|**Identificador y fuente**|**DOI:** `10.5281/zenodo.XXXXXXX` (pendiente de reservar) · **Fuente editable:** [github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia](https://github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia)|
+|**Identificador y fuente**|**DOI:** `10.5281/zenodo.25342297` · **Fuente editable:** [github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia](https://github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia)|
 
-> **Cita sugerida:** Rivera Ibarra, J. G. (2026). _Del papel a la acción: ¿qué es un Agente de IA?_ (v1.0.0). Serie _Bajo el cofre de la IA_, Módulo 4. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX · Licencia CC BY-SA 4.0.
+> **Cita sugerida:** Rivera Ibarra, J. G. (2026). _Del papel a la acción: ¿qué es un Agente de IA?_ (v1.0.0). Serie _Bajo el cofre de la IA_, Módulo 4. Zenodo. https://doi.org/10.5281/zenodo.25342297 · Licencia CC BY-SA 4.0.
 > 
 >   
 
