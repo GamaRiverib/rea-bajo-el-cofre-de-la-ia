@@ -1,95 +1,32 @@
-# Guion escena por escena (audio-first, 9:16). Ver configuracion.yaml y rea-toolkit (npm run audio).
+# Guion del episodio 01 (v0.1). Cada escena es un subtítulo: dura lo que su audio más una pausa.
+# La coreografía vive en la pieza del estudio (gamarivera_dev_studio, voz Profesor); aquí solo la narración.
 video_id: "m01_receta_o_aprendizaje"
 modulo: 1
 titulo: "¿Receta o aprendizaje? El mapa de la IA"
-duracion_objetivo_seg: 54
-hook_frame_0: "NO ES MAGIA. ES UN CUARTO CERRADO."
-
+duracion_objetivo_seg: 90
 escenas:
-  - id: "m01_s01_gancho"
-    objetivo: "gancho"
-    duracion_ref_seg: 5
-    audio_texto: >-
-      ¿Sabías que cuando usas una app de chat con IA, no estás hablando con una persona…
-      ni con un programa normal?
-    texto_en_pantalla:
-      principal: "NO ES MAGIA. ES UN CUARTO CERRADO."
-      secundario: "Ni persona · Ni programa normal"
-    sfx:
-      - { en_palabra: "Sabías", efecto: "whoosh_soft_in.wav", volumen: 0.4 }
-      - { en_palabra: "persona", efecto: "pop_deny.wav", volumen: 0.5 }
-    coreografia_visual:
-      - momento: "frame_0"
-        elementos_svg_html: "Mockup minimalista de burbuja de app de chat al centro del escenario_svg; título superior ya visible."
-        animacion_css: "Escala de entrada rápida (scale 0.92 -> 1.0 en 250ms); pulso suave en puntos de escritura (...)."
-      - momento: "al decir 'persona'"
-        elementos_svg_html: "Silueta de persona y engranaje clásico aparecen a los lados con tache coral (#F43F5E)."
-        animacion_css: "Entrada lateral con shake breve (translateX ±6px) al tachar ambos."
-
-  - id: "m01_s02_contraste"
-    objetivo: "contraste_software_vs_ia"
-    duracion_ref_seg: 15
-    audio_texto: >-
-      En un videojuego, un guardia que siempre camina cinco pasos a la izquierda y cinco a la derecha
-      obedece una receta fija. Eso es software tradicional. La IA moderna no sigue recetas:
-      aprende pistas repetidas viendo millones de ejemplos.
-    texto_en_pantalla:
-      principal: "RECETA FIJA vs. EJEMPLOS"
-      secundario: "Software tradicional → Reglas | IA moderna → Patrones"
-    sfx:
-      - { en_palabra: "camina", efecto: "retro_step_loop.wav", volumen: 0.3 }
-      - { en_palabra: "moderna", efecto: "whoosh_transition.wav", volumen: 0.45 }
-      - { en_palabra: "millones", efecto: "sparkle_data_stream.wav", volumen: 0.4 }
-    coreografia_visual:
-      - momento: "inicio"
-        elementos_svg_html: "Dividir escenario_svg en mitad superior (Receta fija) e inferior (IA moderna). Arriba: sprite geométrico de guardia patrullando sobre una línea con 5 marcas izq/der y etiqueta 'if/else'."
-        animacion_css: "Guardia avanza exactamente 5 pasos a la izquierda y regresa 5 a la derecha en bucle rígido (timing-function: steps(5))."
-      - momento: "al decir 'IA moderna'"
-        elementos_svg_html: "Mitad superior se atenúa (opacity 0.35). Mitad inferior se ilumina en cian (#38BDF8): flujo de 12 tarjetas miniatura de ejemplos entrando a una red simple que resalta 3 puntos conectados en amarillo (#FACC15)."
-        animacion_css: "Tarjetas convergen con stagger de 60ms; los puntos en común brillan con glow suave."
-
-  - id: "m01_s03_cuarto_cerrado_y_agente"
-    objetivo: "analogia_central"
-    duracion_ref_seg: 24
-    audio_texto: >-
-      Dentro de la IA vive el LLM: imagina a alguien que leyó millones de libros, pero está encerrado
-      en un cuarto sin ventanas ni celular. La app de chat es solo la ranura de la puerta: le pasas
-      una hoja con texto y te devuelve otra. Solo cuando alguien afuera le conecta calculadora,
-      internet y herramientas, se convierte en un Agente de IA.
-    texto_en_pantalla:
-      principal: "APP = RANURA · LLM = CUARTO"
-      secundario: "Agente = LLM + Herramientas"
-    sfx:
-      - { en_palabra: "encerrado", efecto: "door_lock_soft.wav", volumen: 0.45 }
-      - { en_palabra: "pasas", efecto: "paper_slide_in.wav", volumen: 0.5 }
-      - { en_palabra: "devuelve", efecto: "paper_slide_out.wav", volumen: 0.5 }
-      - { en_palabra: "calculadora", efecto: "pop_ui_triple.wav", volumen: 0.55 }
-    coreografia_visual:
-      - momento: "inicio"
-        elementos_svg_html: "Rectángulo sólido de bordes gruesos (el cuarto cerrado) sin ventanas, etiqueta superior 'LLM'; dentro, ícono de libros apilados y taches pequeños sobre íconos de ventana y celular."
-        animacion_css: "Dibujo del contorno del cuarto con stroke-dashoffset en 400ms."
-      - momento: "al decir 'ranura'"
-        elementos_svg_html: "Resaltar ranura horizontal en la base del cuarto con etiqueta 'App de chat'. Hoja blanca con símbolo '?' entra desde abajo hacia el cuarto."
-        animacion_css: "translateY(140px -> 0px) con rotación sutil -4deg -> 0deg."
-      - momento: "al decir 'devuelve otra'"
-        elementos_svg_html: "Hoja cian (#38BDF8) con 3 líneas de texto sale por la misma ranura hacia abajo."
-        animacion_css: "translateY(0px -> 140px) y fade-in nítido."
-      - momento: "al decir 'calculadora'"
-        elementos_svg_html: "Un marco exterior violeta (#A855F7) envuelve al cuarto con el título 'AGENTE DE IA'. Alrededor se despliegan 3 nodos conectados por líneas punteadas: Calculadora, Globo Web (internet) y Llave inglesa (herramientas)."
-        animacion_css: "Expansión radial del marco (scale 0.8 -> 1.0) y aparición escalonada de los 3 iconos con bounce ligero."
-
-  - id: "m01_s04_cta"
-    objetivo: "cta_docentes_familias"
-    duracion_ref_seg: 10
-    audio_texto: >-
-      Docentes y familias: descarguen gratis el Módulo 1 y su juego de tarjetas sin computadora
-      en gamarivera punto dev o en nuestro enlace abierto de Zenodo.
-    texto_en_pantalla:
-      principal: "DESCARGA GRATIS · MÓDULO 1"
-      secundario: "gamarivera.dev · Zenodo (CC BY-SA 4.0)"
-    sfx:
-      - { en_palabra: "descarguen", efecto: "chime_positive.wav", volumen: 0.5 }
-    coreografia_visual:
-      - momento: "inicio"
-        elementos_svg_html: "Tarjeta estilizada de portada 'Módulo 1: ¿Receta o aprendizaje?' inclinada -3deg junto a 3 mini-tarjetas recortables ('Receta', 'Patrones', 'Agente'). Debajo, píldora destacada 'gamarivera.dev' y sello 'Zenodo · CC BY-SA 4.0'."
-        animacion_css: "Entrada desde abajo con spring; brillo diagonal recorriendo la píldora de gamarivera.dev."
+  - id: "e1-s1"
+    audio_texto: "Cuando le escribes a una app de chat con IA…"
+  - id: "e1-s2"
+    audio_texto: "…no le hablas a una persona, ni a un programa normal."
+    sfx: [{ en_palabra: "programa", efecto: "gis", volumen: 0.4 }]
+  - id: "e2-s1"
+    audio_texto: "Un guardia de videojuego que camina cinco pasos a la izquierda y cinco a la derecha sigue una receta fija."
+  - id: "e2-s2"
+    audio_texto: "Eso es software tradicional: reglas que alguien escribió, paso por paso."
+  - id: "e3-s1"
+    audio_texto: "La IA moderna no sigue una receta: aprende pistas que se repiten en millones de ejemplos."
+  - id: "e4-s1"
+    audio_texto: "Por dentro vive un LLM. Imagina un cuarto cerrado que leyó millones de libros, sin ventanas ni celular."
+  - id: "e4-s2"
+    audio_texto: "Ojo: adentro no hay nadie. Es solo una forma de imaginarlo."
+  - id: "e4-s3"
+    audio_texto: "La app de chat es la ranura de la puerta: le pasas una hoja con texto y te devuelve otra."
+    sfx: [{ en_palabra: "devuelve", efecto: "gis", volumen: 0.4 }]
+  - id: "e5-s1"
+    audio_texto: "Si alguien afuera le conecta herramientas, como calculadora, internet o calendario, y una persona supervisa, se vuelve un Agente de IA."
+  - id: "e5-s2"
+    audio_texto: "Receta, aprendizaje o agente: ¿cuál es tu app?"
+    sfx: [{ en_palabra: "app", efecto: "gis", volumen: 0.4 }]
+  - id: "e6-s1"
+    audio_texto: "Descarga gratis el Módulo 1 y su juego de tarjetas."
