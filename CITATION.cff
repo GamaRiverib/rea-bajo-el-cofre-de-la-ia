@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Si usas o adaptas este recurso, cítalo con estos metadatos."
+type: dataset
+title: "Bajo el cofre de la IA: Serie de Recursos Educativos Abiertos sobre Inteligencia Artificial, LLMs y Agentes para niñas, niños y jóvenes (9 a 16 años)"
+version: "1.0.0"
+date-released: "2026-12-17"
+license: CC-BY-SA-4.0
+repository-code: "https://github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia"
+url: "https://gamarivera.dev"
+authors:
+  - family-names: "Rivera Ibarra"
+    given-names: "José Gamaliel"
+    affiliation: "Investigador independiente"
+    # orcid: "https://orcid.org/0000-000X-XXXX-XXXX"
+# Reemplazar al reservar el DOI en Zenodo (usar el Concept DOI)
+# doi: "10.5281/zenodo.XXXXXXX"
+keywords:
+  - "Recursos Educativos Abiertos"
+  - "Open Educational Resources"
+  - "Inteligencia Artificial"
+  - "Modelos de lenguaje"
+  - "Agentes de IA"
+  - "Divulgación científica"
+  - "Actividades desconectadas"

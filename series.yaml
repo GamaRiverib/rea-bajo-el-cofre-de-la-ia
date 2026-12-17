@@ -1,0 +1,16 @@
+# Metadatos globales de la serie (fuente única de verdad)
+serie:
+  titulo: "Bajo el cofre de la IA"
+  subtitulo: "Recursos Educativos Abiertos para entender la Inteligencia Artificial, los LLM y los Agentes"
+  version: "1.0.0"
+  fecha: "Diciembre de 2026"
+  concept_doi: "10.5281/zenodo.XXXXXXX"   # reemplazar al reservar el DOI
+  publico: "9 a 16 años · útil también para personas adultas sin perfil técnico"
+  autor: "José Gamaliel Rivera Ibarra"
+  autoria: "Investigador independiente"
+  orcid: ""                                # 0000-000X-XXXX-XXXX
+  sitio: "gamarivera.dev"
+  repositorio: "https://github.com/GamaRiverib/rea-bajo-el-cofre-de-la-ia"
+  licencia: "CC BY-SA 4.0"
+  licencia_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.es"
+  total_modulos: 6

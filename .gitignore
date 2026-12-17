@@ -1,0 +1,5 @@
+# PDF y HTML generados: la descarga oficial vive en Zenodo
+dist/
+node_modules/
+.DS_Store
+Thumbs.db

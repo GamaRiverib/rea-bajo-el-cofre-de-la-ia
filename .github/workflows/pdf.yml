@@ -1,0 +1,48 @@
+# Genera los PDF con rea-toolkit en cada etiqueta vX.Y.Z y los adjunta
+# a un Release de GitHub (borrador) para revisarlos antes de subirlos a Zenodo.
+name: Generar PDF
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: rea
+      - uses: actions/checkout@v4
+        with:
+          repository: GamaRiverib/rea-toolkit
+          path: toolkit
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: toolkit/package-lock.json
+      - run: npm ci
+        working-directory: toolkit
+      - name: Generar PDF
+        working-directory: toolkit
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+        run: npm run pdf -- --repo ../rea
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pdf
+          path: |
+            rea/dist/pdf-lectura/*.pdf
+            rea/dist/pdf-actividades-bn/*.pdf
+      - name: Release (borrador)
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          draft: true
+          files: |
+            rea/dist/pdf-lectura/*.pdf
+            rea/dist/pdf-actividades-bn/*.pdf
