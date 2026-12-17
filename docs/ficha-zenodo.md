@@ -64,14 +64,15 @@ Añade estas dos entradas en la sección _Related works_ de Zenodo para conectar
 
 ### Comunidades sugeridas en Zenodo (_Communities_)
 
-Al subir el depósito puedes enviarlo a una o más comunidades temáticas para aumentar su visibilidad y métricas de descargas (verifica en el buscador interno de Zenodo cuáles aceptan envíos abiertos en el momento de publicar):
+Comunidades verificadas en Zenodo el 17 de diciembre de 2026. Ambas aceptan envíos abiertos y los curadores revisan cada solicitud antes de aceptarla:
 
-- **Open Educational Resources (OER)** / **OER-REA** (comunidades dedicadas a recursos educativos abiertos internacionales y en español).
-    
-- **AI in Education** / **Artificial Intelligence in Education** (comunidades enfocadas en alfabetización y docencia de IA).
-    
-- **Science Communication / Divulgación Científica** (comunidades de acceso universal al conocimiento y comunicación pública de la ciencia).
-    
+| Comunidad | Identificador | Por qué encaja |
+| --- | --- | --- |
+| [Recursos Educativos Abiertos (REA)](https://zenodo.org/communities/r_e_a/) | `r_e_a` | Comunidad en español para REA propios con licencia Creative Commons (recomiendan CC BY-SA) y aplicación directa en docencia. |
+| [Educación Abierta](https://zenodo.org/communities/educacion_abierta/) | `educacion_abierta` | Curada por la Red Argentina de Educación Abierta (AREA); repositorio de recursos educativos abiertos. |
+
+**Descartadas:** no hay comunidades generales de "IA en educación" ni de "divulgación científica" que acepten este tipo de recurso. `ai_edu` solo admite materiales del grupo GRIAL; `aige` es de investigación sobre educación general en IA; las de divulgación son revistas que solo publican sus propios artículos.
+
 - **Comunidad propia:** crear una comunidad para agrupar todos tus futuros REA de _gamarivera.dev_.
     
 
