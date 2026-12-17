@@ -1,0 +1,48 @@
+# Configuración común de los videos cortos de la serie (audio-first, 9:16).
+# Los colores y tipografías son los de gamarivera.dev (mismos tokens que los PDF).
+formato:
+  width: 1080
+  height: 1920
+  fps: 30
+  pausa_entre_escenas_ms: 300
+  loudness_lufs: -14
+  safe_zone_px: { top: 180, bottom: 480, left: 80, right: 200 }
+  zonas_layout:
+    titulo_superior: { x: 80, y: 180, w: 800, h: 160 }
+    escenario_svg: { x: 80, y: 360, w: 800, h: 780 }
+    texto_cinetico: { x: 80, y: 1170, w: 800, h: 250 }
+
+sistema_visual:
+  paleta:
+    fondo: "#0b0f19"        # abyss
+    superficie: "#0d1321"   # surface
+    elevado: "#141b2d"      # lift
+    borde: "#1e2a42"        # wire
+    texto_primario: "#f3f4f6"
+    texto_secundario: "#9ca3af"
+    acento_ia: "#00e5ff"      # electric (LLM / modelos)
+    acento_agente: "#6366f1"  # violet (agentes / herramientas)
+    acento_alerta: "#f43f5e"
+    acento_exito: "#22c55e"
+    acento_resalte: "#facc15"
+  tipografia:
+    display: "Inter 800"
+    cuerpo: "Inter 600"
+    mono: "JetBrains Mono"
+  easing: "cubic-bezier(0.22, 1, 0.36, 1)"
+
+voz:
+  idioma: "es-MX"
+  velocidad: 1.07
+  estilo: "Conversacional, claro y cálido, como una divulgadora que platica con jóvenes; entusiasta sin sonar a locutor de anuncios."
+  elevenlabs:
+    modelo: "eleven_multilingual_v2"
+    # voice_id va en la variable de entorno ELEVENLABS_VOICE_ID
+  gemini:
+    modelo: "gemini-3.8-flash-tts"
+    voz: "Kore"
+
+cta:
+  web: "gamarivera.dev"
+  doi: "10.5281/zenodo.25342296"
+  licencia: "CC BY-SA 4.0"

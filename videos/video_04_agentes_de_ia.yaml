@@ -1,0 +1,84 @@
+# Guion escena por escena (audio-first, 9:16). Ver configuracion.yaml y rea-toolkit (npm run audio).
+video_id: "m04_agentes_de_ia"
+modulo: 4
+titulo: "Del papel a la acción: ¿qué es un Agente de IA?"
+duracion_objetivo_seg: 55
+hook_frame_0: "EL SECRETO DETRÁS DE LOS AGENTES DE IA"
+
+escenas:
+  - id: "m04_s01_gancho"
+    objetivo: "gancho"
+    duracion_ref_seg: 6
+    audio_texto: >-
+      Un modelo de lenguaje sabe muchísimo, pero no puede ver si hoy va a llover.
+      Entonces, ¿cómo hacen los Agentes de IA para revisar el clima, programar o usar sensores?
+    texto_en_pantalla:
+      principal: "EL SECRETO DE LOS AGENTES DE IA"
+      secundario: "¿Cómo pasa de texto a acción?"
+    sfx:
+      - { en_palabra: "llover", efecto: "rain_drop_single.wav", volumen: 0.4 }
+      - { en_palabra: "Agentes", efecto: "whoosh_up.wav", volumen: 0.45 }
+    coreografia_visual:
+      - momento: "frame_0"
+        elementos_svg_html: "Cuarto cerrado del LLM en el centro con un símbolo '?' gris junto a una nube de lluvia afuera del muro; luego se iluminan en violeta (#A855F7) tres íconos orbitando: Termómetro/Clima, Código '</>' y Sensor."
+        animacion_css: "Transición de gris apagado a brillo violeta al mencionar 'Agentes de IA'."
+
+  - id: "m04_s02_ayudante_y_mochila"
+    objetivo: "arquitectura_agente"
+    duracion_ref_seg: 18
+    audio_texto: >-
+      Recuerda a la persona en el cuarto cerrado. Para crear un Agente, ponemos afuera de la puerta
+      a un ayudante con una mochila de herramientas: calculadora, internet, calendario y libreta.
+      El modelo escribe qué necesita, el ayudante lo ejecuta de verdad y le devuelve el resultado.
+    texto_en_pantalla:
+      principal: "LLM (PIENSA) ↔ AYUDANTE (ACTÚA)"
+      secundario: "Mochila: Calculadora · Web · Calendario · Libreta"
+    sfx:
+      - { en_palabra: "mochila", efecto: "zipper_or_pop.wav", volumen: 0.45 }
+      - { en_palabra: "escribe", efecto: "paper_slide_out.wav", volumen: 0.45 }
+      - { en_palabra: "devuelve", efecto: "paper_slide_in.wav", volumen: 0.45 }
+    coreografia_visual:
+      - momento: "inicio"
+        elementos_svg_html: "Esquema vertical limpio en escenario_svg: arriba, el cuarto cerrado ('Cerebro LLM'); abajo, nodo 'Ayudante Coordinador' con 4 botones/herramientas (Calculadora, Globo Web, Calendario, Libreta)."
+        animacion_css: "Los 4 íconos brotan en abanico desde una mochila SVG."
+      - momento: "al decir 'escribe qué necesita'"
+        elementos_svg_html: "Etiqueta 'calc(1250 - 780)' viaja desde el cuarto cerrado hacia la Calculadora; la Calculadora destella en verde y devuelve '470' hacia arriba."
+        animacion_css: "Movimiento sobre path SVG (offset-path) ida y vuelta con destello de confirmación."
+
+  - id: "m04_s03_tren_bicicleta_luz_verde"
+    objetivo: "adaptacion_y_supervision"
+    duracion_ref_seg: 21
+    audio_texto: >-
+      A diferencia de un programa fijo —que es como un tren sobre rieles—, un Agente es un repartidor
+      en bicicleta: si una herramienta marca error, observa y busca otra ruta. Pero ojo con la regla
+      de la luz verde: antes de enviar, borrar o pagar algo real, siempre debe pedir permiso a un humano.
+    texto_en_pantalla:
+      principal: "TREN (FIJO) vs. BICICLETA (AGENTE)"
+      secundario: "Regla obligatoria: 🟢 LUZ VERDE HUMANA"
+    sfx:
+      - { en_palabra: "error", efecto: "soft_alert_beep.wav", volumen: 0.45 }
+      - { en_palabra: "otra ruta", efecto: "reroute_chime.wav", volumen: 0.45 }
+      - { en_palabra: "luz verde", efecto: "green_light_confirm.wav", volumen: 0.55 }
+    coreografia_visual:
+      - momento: "inicio"
+        elementos_svg_html: "Comparación en dos carriles: arriba, tren sobre vía recta que choca y se frena ante un obstáculo 'ERROR'; abajo, bicicleta violeta que frena ante 'ERROR', dibuja una curva alternativa y llega a la meta."
+        animacion_css: "Tren se detiene con sacudida; bicicleta traza línea curva punteada alrededor del obstáculo."
+      - momento: "al decir 'luz verde'"
+        elementos_svg_html: "Aparece un escudo de verificación frente a 3 botones peligrosos ('Enviar', 'Borrar', 'Pagar') y un semáforo cambia de ámbar a verde con la silueta de un humano aprobando: 'LUZ VERDE'."
+        animacion_css: "Botones bloqueados con pulso ámbar hasta que el círculo verde (#22C55E) se enciende con halo."
+
+  - id: "m04_s04_cta"
+    objetivo: "cta_docentes_familias"
+    duracion_ref_seg: 10
+    audio_texto: >-
+      Descarga el Módulo 4 con el juego de roles "El equipo agente" gratis en gamarivera punto dev
+      y en nuestro repositorio abierto de Zenodo.
+    texto_en_pantalla:
+      principal: "DESCARGA GRATIS · MÓDULO 4"
+      secundario: "Juego 'El equipo agente' · gamarivera.dev · Zenodo"
+    sfx:
+      - { en_palabra: "Descarga", efecto: "chime_positive.wav", volumen: 0.5 }
+    coreografia_visual:
+      - momento: "inicio"
+        elementos_svg_html: "Portada 'Módulo 4: Del papel a la acción' rodeada de 4 mini-tarjetas de rol ('Cerebro', 'Clima', 'Calculadora', 'Humano') + píldora 'gamarivera.dev' y sello 'Zenodo · CC BY-SA 4.0'."
+        animacion_css: "Entrada en abanico de las 4 tarjetas de rol con fade-in del CTA."

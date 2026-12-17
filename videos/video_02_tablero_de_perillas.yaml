@@ -1,0 +1,86 @@
+# Guion escena por escena (audio-first, 9:16). Ver configuracion.yaml y rea-toolkit (npm run audio).
+video_id: "m02_tablero_de_perillas"
+modulo: 2
+titulo: "El tablero de perillas: cómo entrena una IA"
+duracion_objetivo_seg: 54
+hook_frame_0: "LA IA NO GUARDA LIBROS POR DENTRO"
+
+escenas:
+  - id: "m02_s01_gancho"
+    objetivo: "gancho"
+    duracion_ref_seg: 6
+    audio_texto: >-
+      Si abrieras por dentro una Inteligencia Artificial, no encontrarías ni un solo libro
+      ni Wikipedia guardada. Solo verías miles de millones de números.
+    texto_en_pantalla:
+      principal: "LA IA NO GUARDA LIBROS"
+      secundario: "0 libros · Miles de millones de números"
+    sfx:
+      - { en_palabra: "abrieras", efecto: "hatch_open.wav", volumen: 0.45 }
+      - { en_palabra: "números", efecto: "digital_matrix_chime.wav", volumen: 0.4 }
+    coreografia_visual:
+      - momento: "frame_0"
+        elementos_svg_html: "Caja metálica con ícono de IA abriéndose en dos puertas; aparece un ícono de libro tachado en coral (#F43F5E) que se disuelve en una cuadrícula de números decimales en fuente mono (0.42, -1.08, 0.91...)."
+        animacion_css: "Puertas giran en perspective rotateY; números aparecen en cascada rápida (opacity 0 -> 1)."
+
+  - id: "m02_s02_analogia_perillas"
+    objetivo: "analogia_tablero_perillas"
+    duracion_ref_seg: 15
+    audio_texto: >-
+      ¿Entonces cómo sabe tanto? Imagina una mesa de sonido gigante con miles de millones de perillas,
+      todas giradas al azar. Al principio, si le pasas la frase "El portero atajó el…", sus perillas
+      están tan revueltas que responde un disparate como "zanahoria".
+    texto_en_pantalla:
+      principal: "EL TABLERO DE PERILLAS"
+      secundario: "El portero atajó el… ❌ zanahoria"
+    sfx:
+      - { en_palabra: "perillas", efecto: "knob_turn_random.wav", volumen: 0.45 }
+      - { en_palabra: "zanahoria", efecto: "error_buzz_playful.wav", volumen: 0.5 }
+    coreografia_visual:
+      - momento: "inicio"
+        elementos_svg_html: "Panel SVG estilo consola de audio (4x3 perillas circulares con indicador de aguja) girando erráticamente en ángulos aleatorios."
+        animacion_css: "Cada aguja SVG rota a ángulos distintos con transiciones desfasadas."
+      - momento: "al decir 'El portero'"
+        elementos_svg_html: "Banner superior en el escenario_svg muestra: 'El portero atajó el [ ___ ]'. Al decir 'zanahoria', cae una pastilla coral (#F43F5E) con 'zanahoria' y un ícono de tache."
+        animacion_css: "Caída con rebote torpe y sacudida horizontal de la pastilla coral."
+
+  - id: "m02_s03_tres_etapas_y_congelado"
+    objetivo: "fases_entrenamiento"
+    duracion_ref_seg: 23
+    audio_texto: >-
+      Entrenarla es jugar millones de veces a adivinar la palabra que falta. Cada vez que falla,
+      se mide el error y se giran un poquito las perillas culpables. Luego, entrenadores humanos
+      le enseñan a responder con orden y a jugar limpio. Al terminar, las perillas se congelan: el modelo no cambia mientras platicas con él.
+    texto_en_pantalla:
+      principal: "3 ETAPAS → PERILLAS CONGELADAS"
+      secundario: "1. Error · 2. Orden · 3. Juego limpio"
+    sfx:
+      - { en_palabra: "giran", efecto: "knob_click_precision.wav", volumen: 0.45 }
+      - { en_palabra: "entrenadores", efecto: "check_pop.wav", volumen: 0.45 }
+      - { en_palabra: "congelan", efecto: "ice_lock.wav", volumen: 0.55 }
+    coreografia_visual:
+      - momento: "inicio"
+        elementos_svg_html: "En la barra superior: 'zanahoria' se reemplaza por 'balón' y luego 'penal' en verde (#22C55E). Medidor de error baja de 95% a 8% mientras las perillas del tablero se alinean con precisión."
+        animacion_css: "Barra de error reduce su width suavemente; agujas de perillas rotan 15-30deg hasta quedar alineadas."
+      - momento: "al decir 'entrenadores humanos'"
+        elementos_svg_html: "El tablero sube y se compacta; aparecen 3 tarjetas apiladas con palomita verde: '1. Adivina la palabra', '2. Ejemplos claros', '3. Juego limpio'."
+        animacion_css: "Slide-in vertical con stagger de 200ms."
+      - momento: "al decir 'se congelan'"
+        elementos_svg_html: "Capa traslúcida azul hielo y un ícono de candado cerrado (#38BDF8) bloquean el tablero de perillas; etiqueta 'Perillas congeladas'."
+        animacion_css: "Overlay con clip-path expandiéndose desde el centro + pulso metálico del candado."
+
+  - id: "m02_s04_cta"
+    objetivo: "cta_docentes_familias"
+    duracion_ref_seg: 10
+    audio_texto: >-
+      Docentes y familias: bajen gratis el Módulo 2 con dos juegos sin computadora para explicar esto
+      en casa o en clase desde gamarivera punto dev y Zenodo.
+    texto_en_pantalla:
+      principal: "DESCARGA GRATIS · MÓDULO 2"
+      secundario: "gamarivera.dev · Zenodo (CC BY-SA 4.0)"
+    sfx:
+      - { en_palabra: "bajen", efecto: "chime_positive.wav", volumen: 0.5 }
+    coreografia_visual:
+      - momento: "inicio"
+        elementos_svg_html: "Portada estilizada 'Módulo 2: El tablero de perillas' + 2 insignias ('Juego del error' y 'Árbitros de alineación') + botón 'gamarivera.dev' y sello 'Zenodo · CC BY-SA 4.0'."
+        animacion_css: "Entrada limpia desde abajo con fade-in escalonado."

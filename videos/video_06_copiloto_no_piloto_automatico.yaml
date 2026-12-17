@@ -1,0 +1,83 @@
+# Guion escena por escena (audio-first, 9:16). Ver configuracion.yaml y rea-toolkit (npm run audio).
+video_id: "m06_copiloto_no_piloto_automatico"
+modulo: 6
+titulo: "Copiloto, no piloto automático: límites y criterio"
+duracion_objetivo_seg: 55
+hook_frame_0: "LA TRAMPA DEL PASTEL DE CHOCOLATE"
+
+escenas:
+  - id: "m06_s01_gancho_pastel"
+    objetivo: "gancho_comprension"
+    duracion_ref_seg: 7
+    audio_texto: >-
+      Imagina a un niño que nunca ha probado un pastel de chocolate, pero escuchó a veinte amigos
+      decir que es delicioso. Si le preguntas, te jura que le encanta.
+    texto_en_pantalla:
+      principal: "LA TRAMPA DEL PASTEL"
+      secundario: "Nunca lo probó… pero sabe qué decir"
+    sfx:
+      - { en_palabra: "pastel", efecto: "pop_soft.wav", volumen: 0.45 }
+      - { en_palabra: "encanta", efecto: "bubble_pop_chat.wav", volumen: 0.45 }
+    coreografia_visual:
+      - momento: "frame_0"
+        elementos_svg_html: "Rebanada de pastel de chocolate SVG dentro de un círculo con etiqueta '0 probadas'; alrededor flotan burbujas pequeñas con palabras ('¡delicioso!', 'suavecito', 'dulce'). Abajo aparece un globo de diálogo confiado: '¡Me encanta!'."
+        animacion_css: "Burbujas flotan suavemente hacia el centro; el globo final entra con bounce seguro."
+
+  - id: "m06_s02_alucinaciones"
+    objetivo: "comprension_y_alucinaciones"
+    duracion_ref_seg: 19
+    audio_texto: >-
+      Así funciona un LLM: sabe qué palabras van juntas, pero no comprende ni siente nada.
+      Y como fue entrenado para devolver siempre una hoja escrita por debajo de la puerta,
+      si no sabe algo o le das poco contexto, puede inventar datos con total seguridad:
+      a eso se le llama alucinación.
+    texto_en_pantalla:
+      principal: "TONO SEGURO ≠ VERDAD"
+      secundario: "Sin contexto claro → Alucinación"
+    sfx:
+      - { en_palabra: "hoja", efecto: "paper_slide_out.wav", volumen: 0.45 }
+      - { en_palabra: "alucinación", efecto: "stamp_alert_coral.wav", volumen: 0.55 }
+    coreografia_visual:
+      - momento: "inicio"
+        elementos_svg_html: "Regresa el cuarto cerrado del LLM (Módulo 1). Por la ranura sale una hoja impecable con sello dorado falso: 'Calendario Naval de Newton (1692)'."
+        animacion_css: "Deslizamiento seguro y elegante de la hoja."
+      - momento: "al decir 'alucinación'"
+        elementos_svg_html: "Una lupa escanea la hoja y estampa un sello diagonal en coral (#F43F5E): 'ALUCINACIÓN · DATO INVENTADO'."
+        animacion_css: "Estampado rápido (scale 1.6 -> 1.0 en 180ms) con micro-vibración del contenedor."
+
+  - id: "m06_s03_efecto_gimnasio_y_copiloto"
+    objetivo: "efecto_gimnasio_y_regla_oro"
+    duracion_ref_seg: 18
+    audio_texto: >-
+      Además, recuerda el efecto gimnasio: si mandas a un robot a levantar pesas por ti,
+      tú no sacas músculo. Usa la IA como copiloto para entender, practicar y revisar
+      —nunca como piloto automático para que haga toda tu tarea.
+    texto_en_pantalla:
+      principal: "COPILOTO ✅ vs. PILOTO AUTOMÁTICO ❌"
+      secundario: "El efecto gimnasio en tu mente"
+    sfx:
+      - { en_palabra: "pesas", efecto: "dumbbell_clink.wav", volumen: 0.4 }
+      - { en_palabra: "copiloto", efecto: "chime_success.wav", volumen: 0.5 }
+    coreografia_visual:
+      - momento: "inicio"
+        elementos_svg_html: "Escena divertida SVG: un mini robot levanta una pesa mientras una silueta humana al lado mira el celular con una barra de 'Fuerza mental' vacía."
+        animacion_css: "Robot sube y baja la pesa dos veces; medidor humano permanece en 0%."
+      - momento: "al decir 'copiloto'"
+        elementos_svg_html: "Split limpio en dos tarjetas: arriba verde (#22C55E) 'COPILOTO ✅ · Entender · Practicar · Revisar'; abajo coral (#F43F5E) atenuada 'PILOTO AUTOMÁTICO ❌ · Copiar sin pensar'."
+        animacion_css: "Tarjeta verde crece ligeramente (scale 1.04) mientras la tarjeta coral se inclina y atenúa."
+
+  - id: "m06_s04_cta_cierre_serie"
+    objetivo: "cta_coleccion_completa"
+    duracion_ref_seg: 11
+    audio_texto: >-
+      Cierra la serie descargando gratis los 6 módulos completos y la Guía para Docentes y Familias
+      en gamarivera punto dev o directo desde Zenodo.
+    texto_en_pantalla:
+      principal: "SERIE COMPLETA 6 + 1 GRATIS"
+      secundario: "gamarivera.dev · DOI en Zenodo · CC BY-SA 4.0"
+    sfx:
+      - { en_palabra: "descargando", efecto: "chime_finale.wav", volumen: 0.55 }
+    coreografia_visual:
+      - momento: "inicio"
+        elementos_svg_html: "Mosaico ordenado (2 filas x 3 columnas) con las 6 portadas de los módulos + tarjeta destacada 'Guía +1 para Docentes y Familias' arriba. Al pie, píldora brillante 'gamarivera.dev' y badge 'Zenodo · Acceso Abierto CC BY-SA 4.0'."
+        animacion_css: "Entrada en cascada (stagger 80ms) de las 7 tarjetas; pulso final suave en los enlaces."

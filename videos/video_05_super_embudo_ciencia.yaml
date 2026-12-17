@@ -1,0 +1,83 @@
+# Guion escena por escena (audio-first, 9:16). Ver configuracion.yaml y rea-toolkit (npm run audio).
+video_id: "m05_super_embudo_ciencia"
+modulo: 5
+titulo: "El súper embudo: cómo la IA acelera la ciencia"
+duracion_objetivo_seg: 54
+hook_frame_0: "LEYERON LIBROS HECHOS CARBÓN SIN ABRIRLOS"
+
+escenas:
+  - id: "m05_s01_gancho"
+    objetivo: "gancho_herculano"
+    duracion_ref_seg: 6
+    audio_texto: >-
+      Hace dos mil años, un volcán convirtió una biblioteca romana entera en rollos de papiro carbonizados. Si intentas desenrollar uno, se hace polvo. ¿Cómo lograron leerlo?
+    texto_en_pantalla:
+      principal: "LIBROS DE CARBÓN SIN ABRIRLOS"
+      secundario: "Herculano · Año 79 d. C. · 2,000 años cerrado"
+    sfx:
+      - { en_palabra: "volcán", efecto: "low_rumble_brief.wav", volumen: 0.45 }
+      - { en_palabra: "polvo", efecto: "crumble_soft.wav", volumen: 0.4 }
+    coreografia_visual:
+      - momento: "frame_0"
+        elementos_svg_html: "Ilustración SVG de un pergamino enrollado oscureciéndose hasta quedar gris carbón con pequeñas grietas; etiqueta de fecha '79 d. C.' arriba."
+        animacion_css: "Partículas sutiles desprendiéndose del borde al mencionar 'se hace polvo'."
+
+  - id: "m05_s02_embudo_cientifico"
+    objetivo: "modelos_especializados_y_embudo"
+    duracion_ref_seg: 21
+    audio_texto: >-
+      No le preguntaron a una app de chat. Científicos usaron rayos X en 3D y modelos de IA
+      especializados para detectar rastros microscópicos de tinta invisible. En medicina pasa algo
+      parecido: la IA predice la forma 3D de millones de proteínas. Funciona como un súper embudo
+      que descarta millones de llaves inútiles en minutos.
+    texto_en_pantalla:
+      principal: "EL SÚPER EMBUDO CIENTÍFICO"
+      secundario: "10,000,000 pruebas → 10 candidatas"
+    sfx:
+      - { en_palabra: "rayos X", efecto: "scanner_beam.wav", volumen: 0.45 }
+      - { en_palabra: "proteínas", efecto: "morph_soft.wav", volumen: 0.4 }
+      - { en_palabra: "embudo", efecto: "filter_whoosh.wav", volumen: 0.5 }
+    coreografia_visual:
+      - momento: "al decir 'rayos X'"
+        elementos_svg_html: "Haz cian (#38BDF8) escanea verticalmente el pergamino de carbón revelando en amarillo (#FACC15) trazos estilizados de letras griegas antiguas en su interior."
+        animacion_css: "Línea láser escanea de arriba a abajo revelando capa oculta con clip-path."
+      - momento: "al decir 'proteínas'"
+        elementos_svg_html: "A la derecha aparece una cadena de cuentas que se pliega rápidamente en una figura 3D estilizada tipo origami."
+        animacion_css: "Transición de puntos en línea recta a polígono 3D plegado."
+      - momento: "al decir 'súper embudo'"
+        elementos_svg_html: "Un gran embudo SVG toma protagonismo: por arriba caen decenas de mini-llaves grises con contador '10,000,000+'; por abajo salen solo 3 llaves doradas brillantes con etiqueta '10 candidatas'."
+        animacion_css: "Lluvia rápida de llaves entrando al embudo; salida lenta y brillante de las 3 llaves finales."
+
+  - id: "m05_s03_telescopio_galileo"
+    objetivo: "validacion_humana"
+    duracion_ref_seg: 17
+    audio_texto: >-
+      Pero aquí va lo más importante: la IA es como el telescopio de Galileo.
+      Te ayuda a ver lo invisible y propone pistas, pero siempre son los arqueólogos,
+      médicos y científicos humanos quienes comprueban qué es real y seguro.
+    texto_en_pantalla:
+      principal: "IA PROPONE · CIENCIA COMPRUEBA"
+      secundario: "Como el telescopio de Galileo"
+    sfx:
+      - { en_palabra: "telescopio", efecto: "lens_focus_click.wav", volumen: 0.45 }
+      - { en_palabra: "comprueban", efecto: "stamp_verified.wav", volumen: 0.5 }
+    coreografia_visual:
+      - momento: "inicio"
+        elementos_svg_html: "Telescopio SVG estilizado apuntando a un círculo de aumento donde las 3 llaves doradas pasan a un sello verde (#22C55E) con 3 íconos humanos: Lupa (arqueología), Microscopio/Matraz (medicina) y Palomita de verificación."
+        animacion_css: "Enfoque de lente (blur 4px -> 0px) y aparición firme del sello 'VERIFICADO POR HUMANOS'."
+
+  - id: "m05_s04_cta"
+    objetivo: "cta_docentes_familias"
+    duracion_ref_seg: 10
+    audio_texto: >-
+      Docentes y familias: descarguen el Módulo 5 con el reto del embudo de llaves gratis
+      en gamarivera punto dev y en el depósito oficial de Zenodo.
+    texto_en_pantalla:
+      principal: "DESCARGA GRATIS · MÓDULO 5"
+      secundario: "Reto de las 16 llaves · gamarivera.dev · Zenodo"
+    sfx:
+      - { en_palabra: "descarguen", efecto: "chime_positive.wav", volumen: 0.5 }
+    coreografia_visual:
+      - momento: "inicio"
+        elementos_svg_html: "Portada 'Módulo 5: El súper embudo' junto a una mini cuadrícula de 16 llaves tachadas dejando 2 resaltadas + píldora 'gamarivera.dev' y sello 'Zenodo · CC BY-SA 4.0'."
+        animacion_css: "Tachado rápido en cascada sobre las mini llaves + brillo suave en el enlace web."

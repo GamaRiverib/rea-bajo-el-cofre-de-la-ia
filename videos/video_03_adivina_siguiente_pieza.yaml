@@ -1,0 +1,89 @@
+# Guion escena por escena (audio-first, 9:16). Ver configuracion.yaml y rea-toolkit (npm run audio).
+video_id: "m03_adivina_siguiente_pieza"
+modulo: 3
+titulo: "Adivina la siguiente pieza: la IA en acción"
+duracion_objetivo_seg: 55
+hook_frame_0: "¿POR QUÉ LA IA 'OLVIDA' EN CHATS LARGOS?"
+
+escenas:
+  - id: "m03_s01_gancho"
+    objetivo: "gancho"
+    duracion_ref_seg: 6
+    audio_texto: >-
+      ¿Te has fijado que una IA no suelta su respuesta de golpe, sino palabra por palabra…
+      y que a veces olvida lo que le pediste hace media hora?
+    texto_en_pantalla:
+      principal: "¿POR QUÉ 'OLVIDA' EN CHATS LARGOS?"
+      secundario: "Palabra por palabra · Sin memoria infinita"
+    sfx:
+      - { en_palabra: "palabra", efecto: "soft_type_clicks.wav", volumen: 0.35 }
+      - { en_palabra: "olvida", efecto: "fade_glitch_soft.wav", volumen: 0.4 }
+    coreografia_visual:
+      - momento: "frame_0"
+        elementos_svg_html: "Ventana minimalista de texto escribiendo una frase pieza por pieza con cursor parpadeante; arriba, un mensaje antiguo ('Habla como pirata') se vuelve borroso y se desvanece."
+        animacion_css: "Cursor blink a 500ms; mensaje superior aplica filter: blur(4px) y opacity 0.2."
+
+  - id: "m03_s02_tokens_y_atencion"
+    objetivo: "tokens_y_marcatextos"
+    duracion_ref_seg: 18
+    audio_texto: >-
+      No está fingiendo que teclea. Primero corta tu mensaje en piezas de LEGO llamadas tokens.
+      Luego pasa un marcatextos mental para distinguir si la palabra "banco" es un asiento del parque
+      o donde guardas dinero. Y después calcula apuestas para elegir una sola pieza siguiente.
+    texto_en_pantalla:
+      principal: "TOKENS + MARCATEXTOS (ATENCIÓN)"
+      secundario: "banco del parque vs. banco de ahorros"
+    sfx:
+      - { en_palabra: "LEGO", efecto: "lego_snap.wav", volumen: 0.5 }
+      - { en_palabra: "marcatextos", efecto: "marker_highlight.wav", volumen: 0.45 }
+      - { en_palabra: "apuestas", efecto: "bar_rise_soft.wav", volumen: 0.4 }
+    coreografia_visual:
+      - momento: "al decir 'piezas de LEGO'"
+        elementos_svg_html: "La palabra 'computadora' se separa en dos bloques estilo LEGO con conectores superiores y números ID: '[compu #412]' + '[tadora #889]'."
+        animacion_css: "Separación horizontal (gap 0px -> 14px) con salto vertical sutil."
+      - momento: "al decir 'marcatextos'"
+        elementos_svg_html: "Aparecen dos frases apiladas: 'Me senté en el [banco] del parque' y 'Fui al [banco] a guardar ahorros'. Un trazo amarillo (#FACC15) ilumina 'senté / parque' arriba y 'guardar / ahorros' abajo, con arcos SVG conectando esas palabras hacia 'banco'."
+        animacion_css: "Animación de resaltado izquierda a derecha (scaleX 0 -> 1); arcos SVG dibujados con stroke-dashoffset."
+      - momento: "al decir 'apuestas'"
+        elementos_svg_html: "Tres barras horizontales de probabilidad: 'penal 52%', 'balón 30%', 'tiro 12%'."
+        animacion_css: "Crecimiento simultáneo de barras con resaltado en la barra #1."
+
+  - id: "m03_s03_domino_y_mesa_trabajo"
+    objetivo: "autorregresivo_y_ventana_contexto"
+    duracion_ref_seg: 21
+    audio_texto: >-
+      Pega esa pieza y vuelve a empezar: "El portero atajó el… penal… en… el… último… minuto".
+      Cada palabra cambia las que siguen. ¿Y por qué olvida en conversaciones largas?
+      Porque la mesa de trabajo dentro del cuarto cerrado tiene tamaño fijo: cuando llegan
+      hojas nuevas, salen las viejas.
+    texto_en_pantalla:
+      principal: "EFECTO DOMINÓ + MESA DE TRABAJO"
+      secundario: "Mesa llena = salen hojas viejas"
+    sfx:
+      - { en_palabra: "penal", efecto: "pop_sequence_6.wav", volumen: 0.4 }
+      - { en_palabra: "mesa", efecto: "paper_shuffle.wav", volumen: 0.45 }
+      - { en_palabra: "viejas", efecto: "paper_slide_out.wav", volumen: 0.45 }
+    coreografia_visual:
+      - momento: "al decir 'El portero'"
+        elementos_svg_html: "Bloques de texto que se acoplan uno tras otro formando la cadena: 'El portero atajó el' -> [+ penal] -> [+ en] -> [+ el] -> [+ último] -> [+ minuto] -> [[FIN]]."
+        animacion_css: "Cada bloque entra en sincronía con la palabra hablada con pop elástico (scale 0.7 -> 1.0)."
+      - momento: "al decir 'mesa de trabajo'"
+        elementos_svg_html: "Vista superior SVG de una mesa rectangular fija con exactamente 4 ranuras para hojas ('H1', 'H2', 'H3', 'H4'). Al entrar 'H5' y 'H6' por la derecha, 'H1 (Regla pirata)' y 'H2' se deslizan fuera del borde izquierdo y desaparecen."
+        animacion_css: "Desplazamiento horizontal continuo de fila de hojas con overflow: hidden y fade-out al cruzar el borde izquierdo."
+
+  - id: "m03_s04_cta"
+    objetivo: "cta_docentes_familias"
+    duracion_ref_seg: 10
+    audio_texto: >-
+      ¿Quieres simular esto con un dado en tu salón o en familia? Descarga gratis el Módulo 3
+      en gamarivera punto dev, con acceso directo al DOI en Zenodo.
+    texto_en_pantalla:
+      principal: "DESCARGA GRATIS · MÓDULO 3"
+      secundario: "Juego del dado · gamarivera.dev · Zenodo"
+    sfx:
+      - { en_palabra: "dado", efecto: "dice_roll.wav", volumen: 0.5 }
+      - { en_palabra: "Descarga", efecto: "chime_positive.wav", volumen: 0.5 }
+    coreografia_visual:
+      - momento: "inicio"
+        elementos_svg_html: "Dado SVG de 6 caras girando junto a la portada 'Módulo 3: Adivina la siguiente pieza' y un mini árbol de 3 ramas; debajo, píldora 'gamarivera.dev' y sello 'DOI en Zenodo · CC BY-SA 4.0'."
+        animacion_css: "Rotación breve del dado que aterriza en la cara 4; brillo suave en CTA."
