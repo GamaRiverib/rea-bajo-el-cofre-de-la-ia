@@ -1,21 +1,27 @@
-# Guion del episodio 01 (v0.1). Cada escena es un subtítulo: dura lo que su audio más una pausa.
+# Guion del episodio 01 (v0.2). Cada escena es un subtítulo: dura lo que su audio más una pausa.
 # La coreografía vive en la pieza del estudio (gamarivera_dev_studio, voz Profesor); aquí solo la narración.
 video_id: "m01_receta_o_aprendizaje"
 modulo: 1
 titulo: "¿Receta o aprendizaje? El mapa de la IA"
 duracion_objetivo_seg: 90
+# Silencios para el dibujo (storyboard aprobado 2026-12-18): entrada de 1.6 s y cola para completar el sello de 8 s.
+entrada_ms: 1600
+cola_ms: 2500
 escenas:
   - id: "e1-s1"
     audio_texto: "Cuando le escribes a una app de chat con IA…"
   - id: "e1-s2"
     audio_texto: "…no le hablas a una persona, ni a un programa normal."
     sfx: [{ en_palabra: "programa", efecto: "gis", volumen: 0.4 }]
+    pausa_despues_ms: 1500
   - id: "e2-s1"
     audio_texto: "Un guardia de videojuego que camina cinco pasos a la izquierda y cinco a la derecha sigue una receta fija."
   - id: "e2-s2"
     audio_texto: "Eso es software tradicional: reglas que alguien escribió, paso por paso."
+    pausa_despues_ms: 1500
   - id: "e3-s1"
     audio_texto: "La IA moderna no sigue una receta: aprende pistas que se repiten en millones de ejemplos."
+    pausa_despues_ms: 2500
   - id: "e4-s1"
     audio_texto: "Por dentro vive un LLM. Imagina a alguien encerrado en un cuarto sin ventanas ni celular, que se leyó millones de libros."
   - id: "e4-s2"
@@ -23,11 +29,13 @@ escenas:
   - id: "e4-s3"
     audio_texto: "La app de chat es la ranura de la puerta: le pasas una hoja con texto y te devuelve otra."
     sfx: [{ en_palabra: "devuelve", efecto: "gis", volumen: 0.4 }]
+    pausa_despues_ms: 2500
   - id: "e5-s1"
     audio_texto: "Si alguien afuera le conecta herramientas, como calculadora, internet o calendario, y una persona supervisa, se vuelve un Agente de IA."
   - id: "e5-s2"
     audio_texto: "Receta, aprendizaje o agente: ¿cuál es tu app?"
     sfx: [{ en_palabra: "app", efecto: "gis", volumen: 0.4 }]
+    pausa_despues_ms: 2500
   - id: "e6-s1"
     audio_texto: "Descarga gratis el Módulo 1 y su juego de tarjetas."
   - id: "e6-s2"
