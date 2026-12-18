@@ -4,9 +4,9 @@ video_id: "m01_receta_o_aprendizaje"
 modulo: 1
 titulo: "¿Receta o aprendizaje? El mapa de la IA"
 duracion_objetivo_seg: 90
-# Silencios para el dibujo (storyboard aprobado 2026-12-18): entrada de 1.6 s y cola para completar el sello de 8 s.
+# Silencios para el dibujo (storyboard aprobado 2026-12-18): entrada de 1.6 s y cola de 8.3 s para el sello (empieza al terminar la voz).
 entrada_ms: 1600
-cola_ms: 2500
+cola_ms: 8300
 escenas:
   - id: "e1-s1"
     audio_texto: "Cuando le escribes a una app de chat con IA…"
