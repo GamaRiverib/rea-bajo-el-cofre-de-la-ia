@@ -40,8 +40,8 @@ voz:
     # voice_id va en la variable de entorno ELEVENLABS_VOICE_ID
   gemini:
     modelo: "gemini-3.8-flash-tts"
-    # Voz clonada de Gama en Google AI Studio (alternativa: voice_b00tz0szsho2).
-    voz: "voice_9lmfcxnusjuy"
+    # Voz clonada de Gama en Google AI Studio, elegida el 2026-12-17 (alternativa: voice_9lmfcxnusjuy).
+    voz: "voice_b00tz0szsho2"
     temperatura: 1
     # Estilo de narración. Describe cómo habla, no quién es: el timbre ya viene de la voz clonada.
     estilo: >-
