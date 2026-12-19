@@ -31,7 +31,7 @@ escenas:
     sfx: [{ en_palabra: "devuelve", efecto: "gis", volumen: 0.4 }]
     pausa_despues_ms: 2500
   - id: "e5-s1"
-    audio_texto: "Si alguien afuera le conecta herramientas, como calculadora, internet o calendario, y una persona supervisa, se vuelve un Agente de IA."
+    audio_texto: "Si alguien afuera le conecta herramientas, como calculadora, internet o calendario, se vuelve un Agente de IA."
   - id: "e5-s2"
     audio_texto: "Receta, aprendizaje o agente: ¿cuál es tu app?"
     sfx: [{ en_palabra: "app", efecto: "gis", volumen: 0.4 }]
